@@ -2,17 +2,19 @@
 <h1 align="center">Vearth</h1>
 <p align="center">A robot training ground with earth-like terrain, in the browser.</p>
 
-<p align="center"><img src="assets/screen-1.png" width="820" alt="Rice terrace"></p>
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Vearth landing page"></p>
 
 > Five small plots of 96 × 96 m, not a simulation of the whole earth. Policies trained here must not be treated as safe for real robots.
 
-**[Live demo](https://vearth-two.vercel.app)**
+**[Open Vearth](https://vearth-two.vercel.app)**
 
 [Watch the promo video](assets/promo.mp4)
 
 ## Features
 
-- Wheeled robot and drone
+- Click the ground and the robot drives or flies there
+- Wheeled robot and drone, with camera, depth and lidar views
+- See the plot from outside or step into the landscape
 - Five Indonesian settings with adjustable weather, friction and slope
 - Sensor noise and repeatable seeds
 - Training and evaluation without a display
